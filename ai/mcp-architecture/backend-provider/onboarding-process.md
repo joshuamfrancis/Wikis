@@ -20,7 +20,7 @@ flowchart LR
 |---|---|---|---|
 | 1. Request | AI team submits the intake: use case, data and operations needed, demand forecast, evidence (CoC-22) | AI team | – |
 | 2. Triage | Check scope (read-only, approved backend), completeness, priority | Backend architect | 3 business days |
-| 3a. Readiness assessment | Full D3 for a new backend, including capacity measurement | System SME, DBA, architect | 2–6 weeks (depends on the measurement period) |
+| 3a. Readiness assessment | Full D3 for a new backend: two sessions with the application owner using the [questionnaire](application-owner-questionnaire.md) (D3a), then capacity measurement | System SME, DBA, architect | 2–6 weeks (depends on the measurement period) |
 | 3b. Light review | New operation on an onboarded backend: side effects, data classification, quota impact | System SME | 5 business days |
 | 4. Decision | Verdict, quota, access-control option, exceptions | System owner, Security | 5 business days |
 | 5. Build | Per D2 | Backend team, Network, DBAs | Per estimate (D8) |

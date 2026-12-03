@@ -33,6 +33,7 @@ Guiding principles:
 | D1 | **Conditions of connection** | Requirements the AI team must meet to connect to any backend | AI team, Security, ARB | [conditions-of-connection.md](conditions-of-connection.md) |
 | D2 | **Backend-side solution design** | The standard controls we build: read-only path, service accounts, F5, resource caps, access control, monitoring, kill switch | Backend leads, Network/F5, DBAs, Security | [backend-solution-design.md](backend-solution-design.md) |
 | D3 | **Readiness assessment** (one per backend) | Discovery record and verdict per system: ready / ready with conditions / not eligible | System owners, Security | [readiness-assessment-template.md](readiness-assessment-template.md) |
+| D3a | **Application owner questionnaire** | 46 discovery questions for the (business and technical) application owner, run as two sessions; answers feed D3 | Application owners | [application-owner-questionnaire.md](application-owner-questionnaire.md) |
 | D4 | **Capacity allocation (quota register)** | Consumer demand vs measured headroom, and the quota we grant | System owners, AI team | [effort-and-capacity-model.xlsx](effort-and-capacity-model.xlsx), *Quota Register* sheet |
 | D5 | **Shared responsibility matrix** | Who owns each control (AI team, backend team or shared), with evidence | Both teams, Security | [shared-responsibility-matrix.md](shared-responsibility-matrix.md) |
 | D6 | **Interface agreement / OLA** | Quotas, availability, change notice, incidents, right to throttle or cut off | Both team leads | [interface-agreement-ola.md](interface-agreement-ola.md) |
@@ -53,7 +54,7 @@ Guiding principles:
 | | T07 | Draft shared responsibility matrix (D5) | D5 draft | T06 | AI team, Security |
 | | T08 | Draft the standard backend-side controls (D2) | D2 draft | T04 | DBAs, Network, Security |
 | | T09 | Draft the onboarding process (D7) and OLA outline (D6) | D6, D7 drafts | T06 | Service management |
-| **2. Discovery** | T10 | Readiness assessment per prioritised backend (D3): interfaces, load and headroom, read-only path, side effects, **where access rules live and how complex they are**, **highest identity tier the backend can support** and what it would take to reach a higher one, acceptable revocation lag, data classification | D3 per backend | T03, T08 | System SMEs, DBAs |
+| **2. Discovery** | T10 | Readiness assessment per prioritised backend (D3): interfaces, load and headroom, read-only path, side effects, **where access rules live and how complex they are**, **highest identity tier the backend can support** and what it would take to reach a higher one, acceptable revocation lag, data classification | D3 per backend, using the questionnaire (D3a) | T03, T08 | Application owner and delegates, DBAs |
 | | T11 | Measure peak utilisation and headroom per backend (≥ 2 weeks of monitoring, including month-end or batch peaks) | Headroom figures | T10 | Operations |
 | | T12 | Check vendor terms and licensing for indirect / API access | Licence note per backend | T10 | Vendor management |
 | | T13 | Allocate quotas (D4) and choose the access-control option per backend | Quota register, decisions | T02, T11 | System owners |

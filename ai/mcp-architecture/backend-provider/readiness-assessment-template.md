@@ -1,6 +1,6 @@
 # D3 – Backend Readiness Assessment: `<System name>`
 
-> Copy this template once per backend, as `assessments/<system-name>.md`.
+> Copy this template once per backend, as `assessments/<system-name>.md`. Gather the answers with the [application owner questionnaire](application-owner-questionnaire.md) (D3a).
 > **Assessor:** · **System owner:** · **Date:** · **Status:** Draft / Final
 
 ## 1. Summary
